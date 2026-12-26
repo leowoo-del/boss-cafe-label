@@ -78,13 +78,4 @@
   <!-- Bottom Lines (same size, close together) -->
   <text x="40" y="76.5" class="bottom-text">NEW YORK BLEND - MEDIUM ROAST 250g</text>
   <text x="40" y="80.5" class="bottom-text">COCO NUTTY CARAMEL</text>
-
-  <!-- Coffee Review 92 Points 2025 Corner Sticker (overlapping top-right) -->
-  <g transform="translate(73, 7)">
-    <circle cx="0" cy="0" r="8.5" class="sticker-bg" />
-    <circle cx="0" cy="0" r="7.4" class="sticker-ring" />
-    <text x="0" y="-3.2" class="sticker-text" font-size="1.8" font-weight="600" letter-spacing="0.3">COFFEE REVIEW</text>
-    <text x="0" y="2.0" class="sticker-text" font-size="5.2" font-weight="700">92</text>
-    <text x="0" y="4.8" class="sticker-text" font-size="1.6" letter-spacing="0.2">POINTS · 2025</text>
-  </g>
 </svg>
