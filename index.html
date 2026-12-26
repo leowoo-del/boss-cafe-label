@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BOSS Café can label brief</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23efe6d6'/><rect x='8' y='5' width='16' height='22' rx='2' fill='%23fbf8f3' stroke='%231f1c18' stroke-width='1.5'/></svg>">
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --paper: #fbf8f3;
+      --ink: #1f1c18;
+      --muted: #5e584f;
+      --line: #d8cfc0;
+      --line-strong: #c4b8a6;
+      --cream: #efe6d6;
+      --callout: #f3ead8;
+      --shadow: 0 18px 40px rgba(48, 38, 24, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 500px at 50% -80px, #fffaf2 0%, transparent 70%),
+        var(--bg);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      font-size: 1.0625rem;
+      line-height: 1.65;
+    }
+
+    .page {
+      width: min(1080px, calc(100% - 2.5rem));
+      margin: 0 auto;
+      padding: 3.5rem 0 5rem;
+    }
+
+    header {
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 2.75rem;
+    }
+
+    h1 {
+      margin: 0 0 0.85rem;
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .summary {
+      margin: 0;
+      max-width: 42rem;
+      color: var(--muted);
+      font-size: 1.125rem;
+    }
+
+    section {
+      margin: 0 0 3rem;
+    }
+
+    h2 {
+      margin: 0 0 1rem;
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    p { margin: 0 0 1rem; }
+
+    ul {
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+
+    li { margin: 0.4rem 0; }
+
+    .photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    figure {
+      margin: 0;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #e8d7b8;
+    }
+
+    figcaption {
+      padding: 0.85rem 1rem 1rem;
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 0.92rem;
+      letter-spacing: 0.01em;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line-strong);
+      background: var(--paper);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 0.95rem;
+      line-height: 1.45;
+    }
+
+    th, td {
+      padding: 0.8rem 0.95rem;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+
+    th {
+      background: var(--cream);
+      font-weight: 650;
+      letter-spacing: 0.01em;
+    }
+
+    tbody tr:last-child td { border-bottom: 0; }
+
+    tbody tr:nth-child(even) td { background: #f7f2ea; }
+
+    td:first-child,
+    th:first-child {
+      font-weight: 600;
+      color: #2b2722;
+    }
+
+    .note {
+      margin: 0.9rem 0 0;
+      color: var(--muted);
+    }
+
+    .callout {
+      margin: 0 0 1rem;
+      padding: 0.95rem 1.1rem;
+      background: var(--callout);
+      border: 1px solid var(--line-strong);
+      border-left: 4px solid #8a6a3b;
+      font-weight: 600;
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        width: min(1080px, calc(100% - 1.5rem));
+        padding: 2.25rem 0 3.5rem;
+      }
+
+      .photos {
+        grid-template-columns: 1fr;
+      }
+
+      th, td {
+        padding: 0.65rem 0.55rem;
+        overflow-wrap: break-word;
+        word-break: normal;
+        hyphens: manual;
+      }
+
+      table { font-size: 0.86rem; }
+
+      th:first-child,
+      td:first-child {
+        width: 6.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>BOSS Café can label brief</h1>
+      <p class="summary">The two selected label designs for the tall white coffee can, with the original brief and the proportions taken from the mockups.</p>
+    </header>
+
+    <section>
+      <h2>Selected designs</h2>
+      <p>Two designs are selected. Both use the same tall white can and the same label layout. They differ only in the title and the illustration.</p>
+      <div class="photos">
+        <figure>
+          <img src="images/freshly-roasted.jpg" width="864" height="1152" alt="Tall white coffee can with a portrait label reading FRESHLY ROASTED above four outlined coffee beans">
+          <figcaption>FRESHLY ROASTED, with coffee beans</figcaption>
+        </figure>
+        <figure>
+          <img src="images/morning.jpg" width="864" height="1152" alt="Tall white coffee can with a portrait label reading MORNING above a line drawing of a coffee cup and saucer with steam">
+          <figcaption>MORNING, with a coffee cup</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Original brief</h2>
+      <ul>
+        <li>The product is a white round coffee can for BOSS Café. These two designs are for the tall can.</li>
+        <li>The reference is retail coffee packaging in the style of Peet’s. Do not use a Christmas or Chinese New Year look.</li>
+        <li>Keep the can white. Apply one adhesive label. Do not print or wrap the whole can.</li>
+        <li>Start with the large can.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What each label shows</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Position</th>
+              <th>FRESHLY ROASTED</th>
+              <th>MORNING</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Title</td>
+              <td>FRESHLY / ROASTED, on two lines</td>
+              <td>MORNING, on one line</td>
+            </tr>
+            <tr>
+              <td>Illustration</td>
+              <td>Four outlined coffee beans</td>
+              <td>Coffee cup and saucer with steam</td>
+            </tr>
+            <tr>
+              <td>Bottom line 1</td>
+              <td>NEW YORK BLEND - MEDIUM ROAST 250g</td>
+              <td>NEW YORK BLEND - MEDIUM ROAST 250g</td>
+            </tr>
+            <tr>
+              <td>Bottom line 2</td>
+              <td>COCO NUTTY CARAMEL</td>
+              <td>COCO NUTTY CARAMEL</td>
+            </tr>
+            <tr>
+              <td>Corner sticker</td>
+              <td>Coffee Review, 92 points, 2025</td>
+              <td>Coffee Review, 92 points, 2025</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">There is no BOSS word and no BOSS logo on either label. There is no Fairtrade sticker.</p>
+    </section>
+
+    <section>
+      <h2>How the label is made</h2>
+      <ul>
+        <li>The label is a portrait rectangle with a cream background and a thin inner border.</li>
+        <li>White can shows around the label on all four sides. The label does not reach the lid, the base, or the sides of the can.</li>
+        <li>The label follows the curve of the can, and still reads as a rectangle from the front.</li>
+        <li>Artwork is black and grey line art only.</li>
+        <li>The title and the two bottom lines are thin, slightly right-slanted, freehand handwritten lettering.</li>
+        <li>The two bottom lines are the same size and sit close together.</li>
+        <li>The illustration sits between the title and the bottom lines, and should not be made too small.</li>
+        <li>The round Coffee Review sticker overlaps the top-right corner of the label.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Size</h2>
+      <p class="callout">No millimetre size was recorded.</p>
+      <p>The figures below are proportions measured from these two mockup photos. They are not production dimensions. A physical diameter and height of the can are needed before these can be turned into millimetres.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Measure</th>
+              <th>Proportion on the mockup</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Label shape</td>
+              <td>Width 1 to height about 1.56</td>
+            </tr>
+            <tr>
+              <td>Label width</td>
+              <td>About 74% of the visible front width of the can</td>
+            </tr>
+            <tr>
+              <td>Side margins</td>
+              <td>About 12% to 14% of the can width on each side</td>
+            </tr>
+            <tr>
+              <td>Label height</td>
+              <td>About 63% of the can body, from the lid seam to the base</td>
+            </tr>
+            <tr>
+              <td>Space above the label</td>
+              <td>About 17% of that body height</td>
+            </tr>
+            <tr>
+              <td>Space below the label</td>
+              <td>About 20% of that body height</td>
+            </tr>
+            <tr>
+              <td>Coffee Review sticker</td>
+              <td>Overlaps the top-right corner, about half on the label and half outside it, and stays inside the edge of the can</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
